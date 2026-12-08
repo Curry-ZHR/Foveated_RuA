@@ -41,4 +41,4 @@ Release assets are already available locally.
   the upstream `webli_en_b16_224_63724782.npz` and the Big Vision trainer that
   consumes `pair_label` and supports gradient accumulation.
 
-[Release assets](https://github.com/Curry-ZHR/RevertVLA/releases/tag/gazepredictor-71sku-v1)
+[Release assets](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/gazepredictor-71sku-v1)

@@ -1,10 +1,10 @@
-# RevertVLA
+# Foveated RuA
 
 **Pre-close verification and executed-action rollback for vision-language-action policies.**
 
 [中文说明](README.zh-CN.md) · [Model downloads](#gazepredictor-models) · [Integration guide](docs/integration.md)
 
-RevertVLA checks the intended grasp target using wrist-camera SigLIP scores,
+Foveated RuA checks the intended grasp target using wrist-camera SigLIP scores,
 holds a rejected close for a bounded observation window, replays the failing
 hand's recently issued actions, and masks non-target objects in the head image
 before asking the VLA policy to try again. The other hand retains its current
@@ -22,7 +22,7 @@ We have uploaded YOLO models for supermarket product detection and SigLIP
 models for aligning grasp prompts with product images.
 
 - **Supermarket YOLO.** Checkpoints for head and wrist cameras, with download
-  availability and checksums listed by view. [YOLO checkpoint index](GazePredictor/yolo/) · [YOLO Release](https://github.com/Curry-ZHR/RevertVLA/releases/tag/gazepredictor-yolo-v1)
+  availability and checksums listed by view. [YOLO checkpoint index](GazePredictor/yolo/) · [YOLO Release](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/gazepredictor-yolo-v1)
 - **SigLIP prompt–image alignment.** Fine-tuned B/16-224 checkpoints and matching TFDS
   datasets for 42 SKUs (step 200) and 71 SKUs (step 362). [42-SKU bundle](GazePredictor/) · [71-SKU bundle](GazePredictor/71sku/)
 
@@ -68,8 +68,8 @@ wrist verification and rejects decisions captured before that reopening.
 Python 3.10+ is sufficient for the core and offline checks. Run from a source checkout:
 
 ```bash
-git clone https://github.com/Curry-ZHR/RevertVLA.git
-cd RevertVLA
+git clone https://github.com/Curry-ZHR/Foveated_RuA.git
+cd Foveated_RuA
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install pytest
@@ -82,7 +82,7 @@ These commands do not load model weights, connect to a robot, or send actions.
 ## Model weights
 
 The recovery runtime bundle is tracked in the `v0.1.1` draft and requires
-repository write access. [Recovery runtime draft](https://github.com/Curry-ZHR/RevertVLA/releases/tag/untagged-3953c4ad90e7fee5696f)
+repository write access. [Recovery runtime draft](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/untagged-3953c4ad90e7fee5696f)
 
 When all runtime assets are available locally, restore them with the
 standard-library installer.
@@ -189,5 +189,5 @@ experimental work and is not presented as validated recovery behavior.
 
 ## License
 
-RevertVLA code is licensed under [Apache-2.0](LICENSE). Third-party components and
+Foveated RuA code is licensed under [Apache-2.0](LICENSE). Third-party components and
 derived model assets retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md).

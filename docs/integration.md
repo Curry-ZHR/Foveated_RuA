@@ -1,6 +1,6 @@
 # Executor integration
 
-RevertVLA provides the deployed recovery state machine and its executor adapters.
+Foveated RuA provides the deployed recovery state machine and its executor adapters.
 Your host application owns camera acquisition, action normalization, control
 authority, joint limits, the stop button, and the RTC connection. The original
 Robot Station server and general robot administration code are external host

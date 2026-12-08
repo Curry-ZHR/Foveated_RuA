@@ -1,4 +1,4 @@
-# RevertVLA
+# Foveated RuA
 
 面向 VLA 推理的闭爪前核验、动作回滚和遮罩重试。[English](README.md)
 
@@ -14,14 +14,14 @@ HOLD 在30Hz约0.667秒，在15Hz约1.333秒；不是固定20张相机图像。
 
 我们已上传商超商品检测 YOLO 模型，以及将抓取提示词（prompt）与商品图像对齐的 SigLIP 模型。
 
-- **商超 YOLO。** 按头部和腕部视角列出权重、下载状态和校验信息。[YOLO 权重索引](GazePredictor/yolo/) · [YOLO Release](https://github.com/Curry-ZHR/RevertVLA/releases/tag/gazepredictor-yolo-v1)
+- **商超 YOLO。** 按头部和腕部视角列出权重、下载状态和校验信息。[YOLO 权重索引](GazePredictor/yolo/) · [YOLO Release](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/gazepredictor-yolo-v1)
 - **SigLIP prompt–image 对齐。** 提供 42 SKU（step 200）和 71 SKU（step 362）的 B/16-224 微调权重及对应 TFDS 数据。[42 SKU 下载说明](GazePredictor/) · [71 SKU 下载说明](GazePredictor/71sku/)
 
 ## 只运行核心示例与测试
 
 ```bash
-git clone https://github.com/Curry-ZHR/RevertVLA.git
-cd RevertVLA
+git clone https://github.com/Curry-ZHR/Foveated_RuA.git
+cd Foveated_RuA
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install pytest
@@ -33,7 +33,7 @@ python -m pytest -q
 
 ## 下载权重并校验
 
-回滚运行时权重对应 `v0.1.1` 草稿，需要仓库写权限。[回滚运行时草稿](https://github.com/Curry-ZHR/RevertVLA/releases/tag/untagged-3953c4ad90e7fee5696f)
+回滚运行时权重对应 `v0.1.1` 草稿，需要仓库写权限。[回滚运行时草稿](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/untagged-3953c4ad90e7fee5696f)
 
 准备好完整的运行时附件后，可从本地目录还原并校验权重。
 

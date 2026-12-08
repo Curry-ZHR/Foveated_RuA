@@ -46,4 +46,4 @@ pass `--asset-dir /path/to/assets`.
   `webli_en_b16_224_63724782.npz` and the Big Vision trainer that consumes
   `pair_label`.
 
-[Release assets](https://github.com/Curry-ZHR/RevertVLA/releases/tag/gazepredictor-42sku-v1)
+[Release assets](https://github.com/Curry-ZHR/Foveated_RuA/releases/tag/gazepredictor-42sku-v1)

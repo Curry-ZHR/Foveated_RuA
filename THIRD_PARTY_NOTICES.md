@@ -12,5 +12,5 @@
   AGPL-3.0 / enterprise licensing terms. See https://www.ultralytics.com/license
   and https://github.com/ultralytics/ultralytics/blob/main/LICENSE.
 
-The repository's Apache-2.0 license applies to the RevertVLA code; it does not
+The repository's Apache-2.0 license applies to the Foveated RuA code; it does not
 replace third-party licenses or grant rights to external training datasets.
