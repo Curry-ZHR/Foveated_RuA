@@ -2,7 +2,7 @@
 
 **Pre-close verification and executed-action rollback for vision-language-action policies.**
 
-[中文说明](README.zh-CN.md) · [Model downloads](https://github.com/Curry-ZHR/RevertVLA/releases/tag/v0.1.1) · [Integration guide](docs/integration.md)
+[中文说明](README.zh-CN.md) · [Model downloads](#gazepredictor-models) · [Integration guide](docs/integration.md)
 
 RevertVLA checks the intended grasp target using wrist-camera SigLIP scores,
 holds a rejected close for a bounded observation window, replays the failing
@@ -15,6 +15,16 @@ checkpoint/configuration checks, offline tests, and executor integration contrac
 The VLA policy server, robot SDK, ROS installation, and the general Robot Station
 web application are host dependencies. VLA checkpoints and experimental gripper
 ROI/segmentation code are outside this release.
+
+## GazePredictor models
+
+We have uploaded YOLO models for supermarket product detection and SigLIP
+models for aligning grasp prompts with product images.
+
+- **Supermarket YOLO.** Checkpoints for head and wrist cameras, with download
+  availability and checksums listed by view. [YOLO checkpoint index](GazePredictor/yolo/) · [YOLO Release](https://github.com/Curry-ZHR/RevertVLA/releases/tag/gazepredictor-yolo-v1)
+- **SigLIP prompt–image alignment.** Fine-tuned B/16-224 checkpoints and matching TFDS
+  datasets for 42 SKUs (step 200) and 71 SKUs (step 362). [42-SKU bundle](GazePredictor/) · [71-SKU bundle](GazePredictor/71sku/)
 
 ## Recovery loop
 
@@ -71,19 +81,21 @@ These commands do not load model weights, connect to a robot, or send actions.
 
 ## Model weights
 
-Weights are GitHub Release assets, kept out of Git history. Download and restore
-the fixed assets with the standard-library installer:
+The recovery runtime bundle is tracked in the `v0.1.1` draft and requires
+repository write access. [Recovery runtime draft](https://github.com/Curry-ZHR/RevertVLA/releases/tag/untagged-3953c4ad90e7fee5696f)
+
+When all runtime assets are available locally, restore them with the
+standard-library installer.
 
 ```bash
-python3 scripts/download_weights.py
+python3 scripts/download_weights.py --asset-dir /path/to/assets
 python3 -B Reverse/check_activation.py
 ```
 
 The downloader verifies asset SHA-256 values and individual restored files.
-`weights/assets.json` records URLs, sizes, and hashes. Downloads can be resumed
-between completed assets; differing existing model files require explicit
-`--force`. For assets downloaded in a browser, use `--asset-dir /path/to/assets`.
-Allow approximately 5 GiB for weights plus cached archives.
+`weights/assets.json` records URLs, sizes, and hashes. Replacing differing
+existing model files requires `--force`. Allow approximately 5 GiB for weights
+plus cached archives.
 
 ```text
 Reverse/checkpoints/

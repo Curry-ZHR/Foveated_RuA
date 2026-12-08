@@ -1,13 +1,14 @@
 # GazePredictor
 
+We have uploaded supermarket YOLO product detectors and SigLIP models for
+grasp prompt–image alignment. [YOLO checkpoints](yolo/)
+
 This directory contains the configuration, SKU labels, tokenizer and download
 manifest for the 42-SKU SigLIP B/16-224 fine-tune. The full step-200 Big Vision
 checkpoint includes model parameters and optimizer state. The dataset is the
 TFDS 1.0.0 version used by the training run, with its original splits.
 
 The 71-SKU run has its own TFDS data and step-362 checkpoint. [71-SKU bundle](71sku/)
-
-YOLO weights are indexed by view and SKU coverage. [YOLO checkpoints](yolo/)
 
 | Split | Image–text pairs | Distinct JPEGs | Positive pairs | Negative pairs |
 | --- | ---: | ---: | ---: | ---: |
