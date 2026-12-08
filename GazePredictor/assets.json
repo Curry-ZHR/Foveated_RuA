@@ -1,0 +1,268 @@
+{
+  "release": "gazepredictor-42sku-v1",
+  "download_base": "https://github.com/Curry-ZHR/RevertVLA/releases/download/gazepredictor-42sku-v1/",
+  "assets": [
+    {
+      "name": "siglip-step200-01.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 91950855,
+      "sha256": "e977db4445c9940d37dc4e24cea8609389c73f9ad527118d51e24d998e665f0a"
+    },
+    {
+      "name": "siglip-step200-02.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 67115584,
+      "sha256": "5b927c0959ad4b3b9cbe5f9fc9abae7f72513bb1e4d91e15b957b32c3219a2fb"
+    },
+    {
+      "name": "siglip-step200-03.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 67109512,
+      "sha256": "c3af3038a08704a83593a81caff5c730189a25f4a1d74f1854b91c465fd666bd"
+    },
+    {
+      "name": "siglip-step200-04.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 67112878,
+      "sha256": "0e2b540d21f7eaf79147a67a331b5a256ed52347c744628eddb89510251bb731"
+    },
+    {
+      "name": "siglip-step200-05.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 67107043,
+      "sha256": "0a09645eeb656620ad7744fbb347d71c867128365296146cbfec0e7e60120c14"
+    },
+    {
+      "name": "siglip-step200-06.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 67036540,
+      "sha256": "4bacd319064450005f0c51da37f8232ad6a8b8a9be83b2ded4fedc1bad9cf0c3"
+    },
+    {
+      "name": "siglip-step200-07.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66839783,
+      "sha256": "fda82b842536230ad72f2b62b1b3bf8ef01c7e744aad1c030e0a2c8f40415a68"
+    },
+    {
+      "name": "siglip-step200-08.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66794297,
+      "sha256": "524f6243cdb5f03b88e3ff87e2e1cb5bc6bfb74b878569b5dcdc34f93506ff05"
+    },
+    {
+      "name": "siglip-step200-09.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65851020,
+      "sha256": "a8c0d6965f6698692055323cf9ee71893314da308d803187ce63f8967de8ae8e"
+    },
+    {
+      "name": "siglip-step200-10.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65706217,
+      "sha256": "28a7661758fcd0db3969078180b3d70ff4953269036ed9c00bd11caf4a157fcf"
+    },
+    {
+      "name": "siglip-step200-11.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65672522,
+      "sha256": "c5410c9fa23f31439920f272da901df9313b6693a2558a47367c0e6cf4e47953"
+    },
+    {
+      "name": "siglip-step200-12.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65656716,
+      "sha256": "2020eefb6295f20f8a25bc8d2de2fe0640fc54d146bb7ec86f4be0339b9ee376"
+    },
+    {
+      "name": "siglip-step200-13.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65636016,
+      "sha256": "bbdf39b772aac7deaf0145f9573f9a1d074f6974310acc460995b119497ccab7"
+    },
+    {
+      "name": "siglip-step200-14.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65613223,
+      "sha256": "5770ade1604e68e48e7931ebbd29228d0cfe920d980d04218449c74c1ec5e78a"
+    },
+    {
+      "name": "siglip-step200-15.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65603050,
+      "sha256": "0170e4dce09b5c27a5e914bb7b7e6439ce487c03400e18a62b87b29619023b50"
+    },
+    {
+      "name": "siglip-step200-16.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65542606,
+      "sha256": "6d334dca0dfae9c943670e63f1f985a331ab0683d8f59572657bde4347d179ce"
+    },
+    {
+      "name": "siglip-step200-17.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65131933,
+      "sha256": "517bc0a5a29861abaafe65cd38520dcc0ac9891e07a2a1dcfc6b980de19f1dd9"
+    },
+    {
+      "name": "siglip-step200-18.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66811376,
+      "sha256": "e3f2eb03a8e2977792ea9b8ef92e025b7ef0afbfd396a0b6fbfe503cb3ee543a"
+    },
+    {
+      "name": "siglip-step200-19.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66430069,
+      "sha256": "d4260efaf8b0829f53910f55888309764b66a7d625442086fda5f6b73894fb22"
+    },
+    {
+      "name": "siglip-step200-20.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66204867,
+      "sha256": "1d5ef52a2aabfa550465d1f06606460e037396fe60ea5e3970ad5abb571ef501"
+    },
+    {
+      "name": "siglip-step200-21.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65959551,
+      "sha256": "9955450c9a1e1b824c14b88e057acdcfbaf7bf520b84d7aa02b8e1e0cc8845c9"
+    },
+    {
+      "name": "siglip-step200-22.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65591665,
+      "sha256": "04a6ea79a8b993438b83d018c7ca79836e079801dc91d6c360049896a79a10e2"
+    },
+    {
+      "name": "siglip-step200-23.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66875312,
+      "sha256": "12f1843d3a278724eeec1805dadfd390da50cefda8e427b2e96b4a49a051c910"
+    },
+    {
+      "name": "siglip-step200-24.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65860723,
+      "sha256": "6a4f231c75444637afbc922cdc522d19d68d2556892f60851e89c290e3228393"
+    },
+    {
+      "name": "siglip-step200-25.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65707425,
+      "sha256": "43266ab9a2f8c37278ebc323d0cc2411af569ba65885109d426c16b437b012b4"
+    },
+    {
+      "name": "siglip-step200-26.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65632040,
+      "sha256": "c6353792aff272f8c59a94c8eeeeb716d1101a3d99efa4444b29b97eb1218129"
+    },
+    {
+      "name": "siglip-step200-27.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65581344,
+      "sha256": "7b75460c79e1de788a2855660915c7430ae8be216ccf43dab3b8d631270c4f24"
+    },
+    {
+      "name": "siglip-step200-28.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65346780,
+      "sha256": "98a9841bfe7345473dfcfce645f33828bbbd90090957c56719c6a50ecf915faa"
+    },
+    {
+      "name": "siglip-step200-29.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 66105967,
+      "sha256": "1d123186c740650cc4317fbbe6ec4fb1fe55d5215f76916327b471290d130741"
+    },
+    {
+      "name": "siglip-step200-30.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 65661039,
+      "sha256": "edb9ce13ef86e6a13fac7110221cefd5c3a7b654cccb56452b98f4014eb8bf95"
+    },
+    {
+      "name": "siglip-step200-31.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 58669515,
+      "sha256": "f052b4826678e4e85bd60c7457c592772f8f55913e5e44551c58a8917863a1ff"
+    },
+    {
+      "name": "tfds-metadata.tar.gz",
+      "kind": "tar.gz",
+      "bytes": 2038,
+      "sha256": "cc0216d71c36b0d90481a7832306e12094b3bdc9caa968f4259ff76f63aa0c8a"
+    },
+    {
+      "name": "zerith_exhibition_comparison-test.tfrecord-00000-of-00001",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-test.tfrecord-00000-of-00001",
+      "bytes": 81992344,
+      "sha256": "4db2f382654d33d83b31e3aedb432723bf473b7a21c5078a86b8396c73360138"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00000-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00000-of-00008",
+      "bytes": 90112425,
+      "sha256": "6783ee77833740187dbe8c067031fb58dff46d0b5c94363574adaca7f660dc34"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00001-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00001-of-00008",
+      "bytes": 87683842,
+      "sha256": "b1b177f5b4c6b24a6eaeb7a32c2d391fd5236440001d4fe3d71ac2464cd927a8"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00002-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00002-of-00008",
+      "bytes": 87327420,
+      "sha256": "ac7adf5afc99f3dc98d9c9e431654cdd35fb6cbe53f964d38cb9d6be4015895d"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00003-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00003-of-00008",
+      "bytes": 86555043,
+      "sha256": "18b9d5477dc752feadf2cf006d79d20cba59ce4e48bd8daae61552d8033c0767"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00004-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00004-of-00008",
+      "bytes": 89009035,
+      "sha256": "06cf0eb453c44bb6e0b8b9eab34738302d7d48f3cea82b467c59da359893c43c"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00005-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00005-of-00008",
+      "bytes": 87121777,
+      "sha256": "bc65d87c28b76e4857eb058e5edf7964497b5baf2691481419b0cc853b46342b"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00006-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00006-of-00008",
+      "bytes": 86144934,
+      "sha256": "7dd81791107adbb21385ff17de3c98f0975cb5a771b3c3e3225f9e8e7521897c"
+    },
+    {
+      "name": "zerith_exhibition_comparison-train.tfrecord-00007-of-00008",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-train.tfrecord-00007-of-00008",
+      "bytes": 85971550,
+      "sha256": "5c05b79768ed18b8d2d47b30c5b1c9f040fd8b84b8397929148988c51868b1f4"
+    },
+    {
+      "name": "zerith_exhibition_comparison-validation.tfrecord-00000-of-00001",
+      "kind": "file",
+      "destination": "dataset/zerith_exhibition_comparison/1.0.0/zerith_exhibition_comparison-validation.tfrecord-00000-of-00001",
+      "bytes": 89967914,
+      "sha256": "bffb4fcfd2daac586699e4f34e2d2d4a0993decf51e4e7c46b7e6d3ca51d1e1f"
+    }
+  ]
+}
