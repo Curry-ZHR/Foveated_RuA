@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download and verify the 42-SKU SigLIP checkpoint and its TFDS dataset."""
+"""Download and verify a GazePredictor checkpoint and its TFDS dataset."""
 
 import argparse
 from contextlib import contextmanager
@@ -63,9 +63,9 @@ def acquire_asset(metadata, spec, directory, offline):
             time.sleep(2 ** (attempt + 1))
 
 
-def restore_file(source, destination, spec):
-    target = ROOT / destination
-    if not target.resolve().is_relative_to(ROOT):
+def restore_file(source, root, destination, spec):
+    target = root / destination
+    if not target.resolve().is_relative_to(root):
         raise ValueError(f"Unexpected asset destination: {target}")
     if matches(target, spec):
         return
@@ -79,38 +79,40 @@ def restore_file(source, destination, spec):
         temporary.replace(target)
 
 
-def restore_archive(asset, files):
+def restore_archive(asset, root, files):
     with tarfile.open(asset, "r:gz") as bundle:
         for member in bundle:
             name = PurePosixPath(member.name)
             if name.is_absolute() or ".." in name.parts or str(name) not in files or not member.isfile():
                 raise ValueError(f"Unexpected archive entry: {member.name}")
             with bundle.extractfile(member) as source:
-                restore_file(source, str(name), files[str(name)])
+                restore_file(source, root, str(name), files[str(name)])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache-dir", type=Path, default=ROOT.parent / ".cache/gazepredictor")
+    parser.add_argument("--bundle", choices=("42sku", "71sku"), default="42sku")
+    parser.add_argument("--cache-dir", type=Path)
     parser.add_argument("--asset-dir", type=Path, help="Use a directory of downloaded Release assets")
     args = parser.parse_args()
 
-    metadata = json.loads((ROOT / "assets.json").read_text())
-    files = json.loads((ROOT / "files.json").read_text())
-    directory = args.asset_dir or args.cache_dir
+    root = ROOT / "71sku" if args.bundle == "71sku" else ROOT
+    metadata = json.loads((root / "assets.json").read_text())
+    files = json.loads((root / "files.json").read_text())
+    directory = args.asset_dir or args.cache_dir or ROOT.parent / ".cache/gazepredictor" / args.bundle
     for spec in metadata["assets"]:
         asset = acquire_asset(metadata, spec, directory, offline=args.asset_dir is not None)
         if spec["kind"] == "tar.gz":
-            restore_archive(asset, files)
+            restore_archive(asset, root, files)
         elif spec["kind"] == "file":
             with asset.open("rb") as source:
-                restore_file(source, spec["destination"], files[spec["destination"]])
+                restore_file(source, root, spec["destination"], files[spec["destination"]])
         else:
             raise ValueError(f"Invalid asset entry: {spec['name']}")
         print(f"Verified and restored {spec['name']}", flush=True)
 
     for name, spec in files.items():
-        if not matches(ROOT / name, spec):
+        if not matches(root / name, spec):
             raise ValueError(f"Restored file missing or invalid: {name}")
     print(f"Verified all {len(files):,} restored checkpoint and dataset files.")
 

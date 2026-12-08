@@ -5,6 +5,8 @@ manifest for the 42-SKU SigLIP B/16-224 fine-tune. The full step-200 Big Vision
 checkpoint includes model parameters and optimizer state. The dataset is the
 TFDS 1.0.0 version used by the training run, with its original splits.
 
+The 71-SKU run has its own TFDS data and step-362 checkpoint. [71-SKU bundle](71sku/)
+
 | Split | Image–text pairs | Distinct JPEGs | Positive pairs | Negative pairs |
 | --- | ---: | ---: | ---: | ---: |
 | Train | 32,853 | 18,351 | 17,170 | 15,683 |
