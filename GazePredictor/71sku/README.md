@@ -5,6 +5,8 @@ original TFDS 1.0.0 dataset from the 400-step training run. Step 362 had the
 lowest recorded training loss. The checkpoint includes model parameters and
 optimizer state.
 
+The training crop pipeline used separate head and wrist YOLO weights. [YOLO checkpoints](../yolo/)
+
 | Split | Image–text pairs | Distinct JPEGs | Positive pairs | Negative pairs |
 | --- | ---: | ---: | ---: | ---: |
 | Train | 109,794 | 53,819 | 53,819 | 55,975 |
